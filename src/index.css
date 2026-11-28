@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #FFFBF7;
+  --color-cherry: #7A284A;
+  --color-cherry-dark: #611E3A;
+  --color-soft-pink: #F8DDE8;
+  --color-rose-pink: #ECA9C4;
+  --color-butter: #FFF1BD;
+  --color-butter-ink: #845900;
+  --color-baby-blue: #DCEEFF;
+  --color-baby-blue-ink: #1C5480;
+  --color-ink: #352630;
+  --color-ink-muted: #755F6D;
+  --color-border-soft: #EFE1E7;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.dual-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+.dual-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #7A284A;
+  border: 2.5px solid #FFFBF7;
+  box-shadow: 0 1px 4px rgba(53, 38, 48, 0.25);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.dual-range-input::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #611E3A;
+}
+
+.dual-range-input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #7A284A;
+  border: 2.5px solid #FFFBF7;
+  box-shadow: 0 1px 4px rgba(53, 38, 48, 0.25);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.dual-range-input::-moz-range-thumb:hover {
+  transform: scale(1.12);
+  background: #611E3A;
+}

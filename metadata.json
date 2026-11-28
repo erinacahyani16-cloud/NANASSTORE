@@ -1,0 +1,10 @@
+{
+  "name": "Nana's FH Database",
+  "description": "Database pribadi untuk menyimpan dan mengelola informasi FH (supplier aplikasi premium), harga modal, kontak admin, grup supplier, dan QRIS pembayaran.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
